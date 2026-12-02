@@ -4,7 +4,7 @@ A Machine Learning and Deep Learning project that recognizes handwritten digits 
 
 ## 🚀 Project Demo
 
-👉 Live application: Coming soon
+👉 https://mnist-handwritten-digit-recognition-hevglkl5w8q8ke6xasoy7j.streamlit.app/
 
 ## 📌 Project Overview
 
@@ -247,10 +247,9 @@ B.Tech Information Technology Graduate | Data Science & Machine Learning
 
 ## 🔗 Links
 
-LINKEDIN : Add your GitHub repository link here.
+LINKEDIN : https://www.linkedin.com/in/vamshi-machapathri/
 
-Live Application: Coming soon.
+Live Application: https://mnist-handwritten-digit-recognition-hevglkl5w8q8ke6xasoy7j.streamlit.app/
 
 ---
 
-**Project Status:** 🚧 In Progress
